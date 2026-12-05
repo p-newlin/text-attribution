@@ -33,9 +33,8 @@ def get_term_lengths(texts: list[str]) -> np.ndarray:
 
 
 def get_prop_len(lenArray: np.ndarray, cutoff: int,) -> np.ndarray:
-    """measures the proportion of terms in the document
-    with a length greater than cutoff. accepts a padded
-    lenArray and returns a 1D array of proportions.
+    """measures the proportion of terms in the document with a length greater 
+    than cutoff. accepts a padded lenArray and returns a 1D array of proportions.
     """
 
     check_condition = lambda x: np.sum(
@@ -50,10 +49,9 @@ def get_prop_len(lenArray: np.ndarray, cutoff: int,) -> np.ndarray:
 
 
 def get_len_distribution(num_splines: int = 4):
-    """function to create a fixed with kernel
-    representation of the distribution of term lengths
-    within a document. splits the text into num_splines
-    groups and gets the summary term length at each spline.
+    """function to create a fixed with kernel representation of the distribution
+    of term lengths within a document. splits the text into num_splines groups
+    and gets the summary term length at each spline.
     """
     return
 
