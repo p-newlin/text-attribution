@@ -7,12 +7,9 @@ import numpy as np
 
 
 def get_term_lengths(texts: list[str]) -> np.ndarray:
-    """builds a padded array of term lengths
-    by document, where each row is a document
-    and each column is a term position.
-    right pads to the shape of the longest
-    document.
-    """
+    """builds a padded array of term lengths by document, where each row
+    is a document and each column is a term position. right pads to the
+    shape of the longest document."""
 
     listArrays: list[np.ndarray] = [
         np.array(
@@ -34,8 +31,8 @@ def get_term_lengths(texts: list[str]) -> np.ndarray:
 
 def get_prop_len(lenArray: np.ndarray, cutoff: int,) -> np.ndarray:
     """measures the proportion of terms in the document with a length greater 
-    than cutoff. accepts a padded lenArray and returns a 1D array of proportions.
-    """
+    than cutoff. accepts a padded lenArray and returns a 1D array
+    of proportions."""
 
     check_condition = lambda x: np.sum(
         np.where(lenArray > x, 1, 0),
@@ -51,8 +48,8 @@ def get_prop_len(lenArray: np.ndarray, cutoff: int,) -> np.ndarray:
 def get_len_distribution(num_splines: int = 4):
     """function to create a fixed with kernel representation of the distribution
     of term lengths within a document. splits the text into num_splines groups
-    and gets the summary term length at each spline.
-    """
+    and gets the summary term length at each spline."""
+
     return
 
 def smooth_len_kernel():
